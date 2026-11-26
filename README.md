@@ -1,6 +1,6 @@
 # Hi, I'm Ghilo M 👋
 
-Civil engineering graduate. I taught math at a French middle school from 2020 to 2024, and I'm now studying civil and environmental engineering in Italy.
+Civil engineering graduate. I taught middle school math from 2020 to 2024, and I'm now studying civil and environmental engineering in Italy.
 
 I build **[Calcupia](https://calcupia.com/)**, a site of free online calculators where every result comes with its formula and a worked example, so you can check the answer instead of just trusting it.
 
