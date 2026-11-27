@@ -1,4 +1,4 @@
-# Hi, I'm Ghilo M 👋
+# Hi, I'm Ghilo 👋
 
 Civil engineering graduate. I taught middle school math from 2020 to 2024, and I'm now studying civil and environmental engineering in Italy.
 
